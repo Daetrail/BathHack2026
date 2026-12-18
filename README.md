@@ -27,6 +27,16 @@
 
 FindMyToilet is an iOS app for finding public toilets near you. Users add toilets to a shared map, say whether they're free, and leave ratings and reviews with photos. It has an iOS frontend built in SwiftUI and a Node.js backend.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/welcome.jpg" alt="Welcome screen" width="250" />
+  &nbsp;
+  <img src="docs/screenshots/list.jpg" alt="Nearby toilets list" width="250" />
+  &nbsp;
+  <img src="docs/screenshots/detail.jpg" alt="Toilet details and reviews" width="250" />
+</p>
+
 ## Features
 
 - **Map and list view.** See every toilet near you, with its rating, photo and distance.
